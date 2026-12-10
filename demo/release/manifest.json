@@ -1,7 +1,7 @@
 ﻿{
-  "version": "0.9.4",
+  "version": "0.9.5",
   "url": "https://raw.githubusercontent.com/ztstc/usbhub-ota/main/demo/release/usbhub_demo.bin",
-  "size": 3001296,
-  "notes": "扩大底部按钮命中区，修复点按钮需要偏上的问题",
+  "size": 3001376,
+  "notes": "天气设置行增加按压反馈；待机页隐藏异常角标热区",
   "project": "usbhub_demo"
 }
