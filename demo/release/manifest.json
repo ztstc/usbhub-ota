@@ -1,7 +1,7 @@
 ﻿{
   "version": "0.9.1",
-  "url": "https://github.com/OWNER/usbhub-ota/releases/download/v0.9.1/usbhub_demo.bin",
-  "size": 2995216,
-  "notes": "OTA test",
+  "url": "https://raw.githubusercontent.com/ztstc/usbhub-ota/main/demo/release/usbhub_demo.bin",
+  "size": 2995344,
+  "notes": "优化端口状态排版：1#-6# 两列对齐，状态不再压到右列",
   "project": "usbhub_demo"
 }
