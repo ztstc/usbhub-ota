@@ -1,7 +1,7 @@
 ﻿{
-  "version": "0.9.3",
+  "version": "0.9.4",
   "url": "https://raw.githubusercontent.com/ztstc/usbhub-ota/main/demo/release/usbhub_demo.bin",
   "size": 3001296,
-  "notes": "demo 板背光改为 LEDC PWM，可 0-100% 调光",
+  "notes": "扩大底部按钮命中区，修复点按钮需要偏上的问题",
   "project": "usbhub_demo"
 }
